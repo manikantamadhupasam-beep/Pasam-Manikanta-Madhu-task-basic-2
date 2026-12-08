@@ -1,0 +1,16 @@
+test_batch (test_pipeline.PipelineTests.test_batch) ... ok
+test_cleaning (test_pipeline.PipelineTests.test_cleaning) ... ok
+test_invalid_image (test_pipeline.PipelineTests.test_invalid_image) ... ok
+test_missing_folder (test_pipeline.PipelineTests.test_missing_folder) ... ok
+test_model_output (test_pipeline.PipelineTests.test_model_output) ... /opt/pyvenv/lib/python3.13/site-packages/keras/src/backend/torch/core.py:253: DeprecationWarning: __array__ implementation doesn't accept a copy keyword, so passing copy=False failed. __array__ must implement 'dtype' and 'copy' keyword arguments. To learn more, see the migration guide https://numpy.org/devdocs/numpy_2_0_migration_guide.html#adapting-to-changes-in-the-copy-keyword
+  return np.array(x)
+/opt/pyvenv/lib/python3.13/site-packages/keras/src/utils/python_utils.py:196: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  value = float(value)
+ok
+test_saved_model (test_pipeline.PipelineTests.test_saved_model) ... ok
+test_splits (test_pipeline.PipelineTests.test_splits) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.178s
+
+OK

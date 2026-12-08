@@ -1,0 +1,16 @@
+{
+  "mode": "synthetic smoke test",
+  "backend": "torch",
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "train": 112,
+  "validation": 24,
+  "test": 24,
+  "cleaning": {
+    "raw": 162,
+    "invalid": 1,
+    "duplicates": 1,
+    "conflicting": 0,
+    "clean": 160
+  }
+}

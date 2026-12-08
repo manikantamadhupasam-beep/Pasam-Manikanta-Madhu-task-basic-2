@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/PetImages/
+data/*.zip
+outputs/real/*.keras
+outputs/real/splits.csv

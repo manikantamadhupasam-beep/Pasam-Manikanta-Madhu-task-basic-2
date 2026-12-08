@@ -1,0 +1,1 @@
+synthetic smoke test; accuracy=1.0000; macro F1=1.0000. Inspect off-diagonal confusion counts and validation loss. Synthetic results are not evidence of photo classification. Exact duplicates excluded; near duplicates or shared animals may remain in real data.
